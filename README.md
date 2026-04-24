@@ -1,0 +1,1 @@
+This is a simple command-line calculator built in Python that performs basic arithmetic operations including addition, subtraction, multiplication, and division using functions, user input, conditional statements, and error handling, allowing users to select an operation, enter values, and receive a rounded result while preventing errors such as division by zero.
